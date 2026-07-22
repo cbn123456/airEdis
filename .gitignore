@@ -1,0 +1,33 @@
+# ESP-IDF 编译产物
+ESP32/build/
+ESP32/sdkconfig
+ESP32/sdkconfig.old
+*.elf
+*.bin
+*.map
+*.o
+*.a
+
+# Java / Spring Boot 编译产物
+backend/target/
+backend/.mvn/
+*.jar
+*.war
+
+# 前端编译产物
+frontend/node_modules/
+frontend/dist/
+frontend/.vscode/
+
+# 编辑器配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+Thumbs.db
+.DS_Store
+
+# 日志
+*.log
